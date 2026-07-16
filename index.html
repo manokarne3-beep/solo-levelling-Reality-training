@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Solo Leveling Reality Training</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Solo Leveling Reality Training</h1>
+
+  <!-- Registration -->
+  <div id="register">
+    <h2>Enter Your Name</h2>
+    <input type="text" id="username" placeholder="Your name">
+    <button onclick="register()">Start</button>
+  </div>
+
+  <!-- Monarch Guide -->
+  <div id="guide" style="display:none;">
+    <h2>Choose Your Monarch Path</h2>
+    <div class="monarchs">
+      <button onclick="chooseMonarch('Ice')">❄️ Ice Monarch</button>
+      <button onclick="chooseMonarch('Thunder')">⚡ Thunder Monarch</button>
+      <button onclick="chooseMonarch('Fire')">🔥 Fire Monarch</button>
+      <button onclick="chooseMonarch('Beast')">🐺 Beast Monarch</button>
+      <button onclick="chooseMonarch('Serpent')">🐍 Serpent Monarch</button>
+    </div>
+  </div>
+
+  <!-- Dashboard Preview -->
+  <div id="dashboard" style="display:none;">
+    <h2>Welcome, <span id="user"></span></h2>
+    <p>Monarch Path: <span id="monarch"></span></p>
+    <p>Rank: <span id="rank">E-Rank</span></p>
+    <p>Level: <span id="level">1</span> / 150</p>
+    <p>Quests Completed: <span id="questsCompleted">0</span></p>
+
+    <button onclick="startQuest()">Start Quest</button>
+    <button onclick="resetUser()">Reset Progress</button>
+  </div>
+
+  <!-- Quest Page -->
+  <div id="questPage" style="display:none;" class="quest-page">
+    <h2 id="questTitle"></h2>
+    <div id="questTasks"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
