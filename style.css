@@ -1,0 +1,39 @@
+body {
+  background: radial-gradient(circle at center, #0a0a1a, #000);
+  color: #0ff;
+  font-family: 'Orbitron', sans-serif;
+  text-align: center;
+}
+h1 {
+  color: #a0f;
+  text-shadow: 0 0 15px #0ff;
+}
+button {
+  background: #222;
+  color: #0ff;
+  border: 2px solid #0ff;
+  padding: 10px 20px;
+  margin: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+button:hover {
+  background: #0ff;
+  color: #111;
+}
+#dashboard, #questPage {
+  border: 2px solid #0ff;
+  padding: 20px;
+  margin-top: 20px;
+  background: rgba(0,0,0,0.7);
+}
+.quest-page h2 {
+  font-size: 28px;
+  color: #ff0;
+  text-shadow: 0 0 10px #f00;
+}
+label {
+  font-size: 22px;
+  display: block;
+  margin: 10px;
+}
